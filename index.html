@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Margot Ashby — Cozy Mystery Author | Starlight Motor Court Mysteries</title>
+<meta name="description" content="Margot Ashby writes clean, cozy mysteries on Route 66. Read the Starlight Motor Court Mysteries: No Vacancy for Murder and Checkout Is at Noon. Free to read with Kindle+.">
+<meta property="og:title" content="Margot Ashby — Starlight Motor Court Mysteries">
+<meta property="og:description" content="Clean, cozy mysteries under the neon on Route 66.">
+<meta property="og:image" content="novacancy.jpg">
+<style>
+  :root{
+    --plum:#2b1a2e; --plum2:#3d2442; --pink:#ff8fb1; --teal:#7fe0d6; --sand:#f7d9a8;
+    --sunset:#e8795a; --cream:#fff6ea; --text:#3a2a33; --muted:#7d6a72; --card:#fffaf2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;color:var(--text);background:var(--cream);line-height:1.65}
+  h1,h2,h3{font-family:"Iowan Old Style",Georgia,serif;font-weight:600;letter-spacing:.01em}
+  a{color:var(--sunset)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  nav{position:sticky;top:0;z-index:5;background:rgba(43,26,46,.92);backdrop-filter:blur(8px)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .brand{font-family:Georgia,serif;font-size:1.1rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);text-decoration:none}
+  nav ul{display:flex;gap:26px;list-style:none}
+  nav ul a{color:#e9d9e3;text-decoration:none;font-size:.92rem;letter-spacing:.05em}
+  nav ul a:hover{color:var(--pink)}
+
+  .hero{position:relative;overflow:hidden;color:var(--cream);
+    background:linear-gradient(180deg,#2b1a2e 0%,#5a2a4a 45%,#c2604a 85%,#f0a35e 100%)}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;
+    background:linear-gradient(180deg,transparent,#2b1a2e55),
+    linear-gradient(90deg,#5b2c2a 0 12%,transparent 12% 18%,#6b3428 18% 34%,transparent 34% 60%,#5b2c2a 60% 74%,transparent 74%);
+    clip-path:polygon(0 60%,8% 30%,12% 60%,18% 45%,25% 20%,34% 55%,45% 60%,60% 35%,66% 10%,74% 50%,86% 55%,100% 30%,100% 100%,0 100%);opacity:.75}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;padding:80px 24px 110px}
+  .eyebrow{color:var(--teal);letter-spacing:.3em;text-transform:uppercase;font-size:.78rem;font-weight:600}
+  .hero h1{font-size:clamp(2.8rem,6.5vw,5rem);line-height:1.02;margin:14px 0 18px;color:#fff}
+  .hero h1 em{color:var(--pink);font-style:italic;text-shadow:0 0 18px #ff8fb188}
+  .hero p.lead{font-size:1.18rem;color:var(--sand);max-width:32ch}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem}
+  .btn.primary{background:var(--pink);color:var(--plum)}
+  .btn.primary:hover{background:#ffb0c8}
+  .btn.ghost{border:1.5px solid #ffffff70;color:#fff}
+  .btn.ghost:hover{border-color:var(--teal)}
+  .btn.dark{background:var(--plum);color:#fff}
+  .btn.line{border:1.5px solid var(--plum);color:var(--plum)}
+  .hero .cover img{width:min(320px,70vw);border-radius:6px;box-shadow:0 30px 70px #0008,0 0 50px #ff8fb155;display:block;margin:0 auto}
+
+  section{padding:90px 0}
+  .title{text-align:center;margin-bottom:50px}
+  .title h2{font-size:clamp(2.1rem,4vw,2.8rem);color:var(--plum)}
+  .title p{color:var(--muted);margin-top:6px}
+
+  .book{display:grid;grid-template-columns:250px 1fr;gap:44px;align-items:start;background:var(--card);border:1px solid #2b1a2e14;border-radius:16px;padding:36px;margin-bottom:34px;box-shadow:0 10px 30px #2b1a2e10}
+  .book img{width:100%;border-radius:6px;box-shadow:0 16px 36px #2b1a2e40}
+  .book .no{color:#2a9d92;letter-spacing:.25em;text-transform:uppercase;font-size:.75rem;font-weight:700}
+  .book h3{font-size:2.2rem;color:var(--plum);margin:6px 0 4px}
+  .book .tag{color:var(--sunset);font-style:italic;font-family:Georgia,serif;margin-bottom:16px;font-size:1.08rem}
+  .book p{margin-bottom:12px}
+  .tropes{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .tropes span{font-size:.8rem;background:#ff8fb122;color:var(--plum2);padding:4px 12px;border-radius:999px}
+  .soon{display:inline-block;background:var(--teal);color:var(--plum);font-size:.75rem;font-weight:700;letter-spacing:.1em;padding:3px 10px;border-radius:6px;margin-left:8px;vertical-align:middle}
+
+  .order{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+  .step{width:220px;text-align:center;padding:26px 18px;border-radius:14px;background:#fff;border:1px solid #2b1a2e14}
+  .step b{display:block;font-family:Georgia,serif;font-size:2rem;color:var(--sunset)}
+  .step em{display:block;color:var(--muted);font-size:.85rem;margin-top:6px}
+
+  .about-sec{background:var(--plum);color:#eadfe6}
+  .about{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
+  .about img{width:100%;border-radius:50%;border:6px solid #ff8fb155;box-shadow:0 20px 50px #0007}
+  .about h2{font-size:2.5rem;color:var(--sand);margin:8px 0 18px}
+  .about p{margin-bottom:14px;font-size:1.05rem}
+
+  footer{padding:34px 0;text-align:center;color:var(--muted);font-size:.82rem}
+
+  @media (max-width:760px){
+    nav ul{display:none}
+    .hero .wrap,.book,.about{grid-template-columns:1fr}
+    .book{padding:24px}
+    .book img{max-width:230px;margin:0 auto}
+    .about img{max-width:240px;margin:0 auto}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Margot Ashby</a>
+  <ul><li><a href="#books">Books</a></li><li><a href="#order">Reading order</a></li><li><a href="#about">About</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Clean cozy mysteries</div>
+      <h1>Check in. <em>Find out who did it.</em></h1>
+      <p class="lead">A 1952 Route 66 motor court, a grandmother who plays poker for keeps, a one-eyed cat, and murder under the neon.</p>
+      <div class="btns">
+        <a class="btn primary" href="https://www.amazon.com/dp/B0HTK98WJ2">Start with No Vacancy for Murder</a>
+        <a class="btn ghost" href="#books">See the series</a>
+      </div>
+    </div>
+    <div class="cover"><img src="novacancy.jpg" alt="No Vacancy for Murder by Margot Ashby, book cover"></div>
+  </div>
+</header>
+
+<section id="books"><div class="wrap">
+  <div class="title"><h2>The Starlight Motor Court Mysteries</h2><p>Free to read with Kindle+ (formerly Kindle Unlimited)</p></div>
+
+  <article class="book">
+    <img src="novacancy.jpg" alt="No Vacancy for Murder cover">
+    <div>
+      <div class="no">Book One</div>
+      <h3>No Vacancy for Murder</h3>
+      <div class="tag">Some signs are the real thing. Some people aren't.</div>
+      <p>Josie Marlow spent nine years proving that people didn't fall down stairs. Burned out and nearly broke, she comes home to her grandmother's Route 66 motel in tiny Juniper Flats, Arizona, just in time for the news: Gran is selling the Starlight to a truck-stop chain.</p>
+      <p>Then a big-hearted neon-sign picker is found dead beneath the most famous sign in town. The sheriff calls it an accident. Josie sees a ladder set at the wrong angle, and a room key that came back after its owner was already gone.</p>
+      <div class="tropes"><span>Amateur sleuth</span><span>Small town</span><span>Fair-play clues</span><span>Cat sidekick</span><span>Slow-burn romance</span></div>
+      <div class="btns">
+        <a class="btn dark" href="https://www.amazon.com/dp/B0HTK98WJ2">Kindle</a>
+        <a class="btn line" href="https://www.amazon.com/dp/B0HTQ1R5YS">Paperback</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="book">
+    <img src="checkout.jpg" alt="Checkout Is at Noon cover">
+    <div>
+      <div class="no">Book Two <span class="soon">DECEMBER 9</span></div>
+      <h3>Checkout Is at Noon</h3>
+      <div class="tag">Twelve rooms. One empty bed.</div>
+      <p>For the first time in years, every room at the Starlight is booked: a European motorcycle tour, and an eighty-one-year-old Italian gentleman who stayed here once before, in the summer of 1966, and never forgot the girl at the front desk.</p>
+      <p>Then, the morning after the Fourth of July fireworks, the tour's charming, debt-ridden owner doesn't come out for checkout, and the first test points to the one man Gran would never suspect.</p>
+      <div class="tropes"><span>Amateur sleuth</span><span>Second chances</span><span>Monsoon season</span><span>Can be read on its own</span></div>
+      <div class="btns">
+        <a class="btn dark" href="https://www.amazon.com/dp/B0HTKTSWYH">Pre-order on Kindle</a>
+        <a class="btn line" href="https://www.amazon.com/dp/B0HTQS98KT">Paperback</a>
+      </div>
+    </div>
+  </article>
+</div></section>
+
+<section id="order" style="padding-top:0"><div class="wrap">
+  <div class="title"><h2>Reading Order</h2><p>Each mystery stands on its own. Read in order to watch the town (and the romance) grow.</p></div>
+  <div class="order">
+    <div class="step"><b>1</b>No Vacancy for Murder<em>Mother Road Days</em></div>
+    <div class="step"><b>2</b>Checkout Is at Noon<em>Fourth of July</em></div>
+    <div class="step"><b>3</b>Coming next<em>Out among the stone trees</em></div>
+  </div>
+</div></section>
+
+<section id="about" class="about-sec"><div class="wrap about">
+  <img src="author.jpg" alt="Margot Ashby">
+  <div>
+    <div class="eyebrow">About the author</div>
+    <h2>Margot Ashby</h2>
+    <p>Margot Ashby writes clean, cozy mysteries set along the old roads of the American Southwest, where the motels still hand out real brass keys and everybody in town knows your grandmother.</p>
+    <p>Expect small-town secrets, fair-play clues, green chile, desert sunsets, and a slow-burn romance that takes its time.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://www.amazon.com/dp/B0HTK98WJ2">Find Margot on Amazon</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Margot Ashby · Starlight Motor Court Mysteries · Written with the help of AI tools</div></footer>
+</body>
+</html>
